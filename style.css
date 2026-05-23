@@ -1,0 +1,64 @@
+/* Phantom Flow Blue and Dark Premium Theme Variable Rules */
+.bg-phantom-dark {
+    background-color: #0d1117 !important;
+}
+.bg-phantom-card {
+    background-color: #161b22 !important;
+}
+.text-phantom-blue {
+    color: #58a6ff !important;
+}
+.text-light-grey {
+    color: #c9d1d9 !important;
+}
+
+/* Primary Flow Buttons */
+.btn-phantom-primary {
+    background-color: #1f6feb;
+    color: #ffffff;
+    border: none;
+    transition: background 0.3s ease;
+}
+.btn-phantom-primary:hover {
+    background-color: #388bfd;
+    color: #ffffff;
+}
+
+/* Precision Centered Image Framework */
+.image-frame {
+    max-height: 380px;
+    width: 100%;
+    max-width: 580px;
+    object-fit: cover;
+    border: 3px solid #30363d;
+}
+
+/* Card Visual System Setup */
+.card-img-custom {
+    height: 200px;
+    object-fit: cover;
+}
+.card-hover {
+    transition: transform 0.25s ease, border-color 0.25s ease;
+    border: 1px solid #21262d !important;
+}
+.card-hover:hover {
+    transform: translateY(-5px);
+    border-color: #58a6ff !important;
+}
+
+/* Customized Requested Social Buttons */
+.btn-social {
+    color: #ffffff !important;
+    border: none;
+    font-weight: 500;
+    padding: 10px 20px;
+    border-radius: 8px;
+    transition: opacity 0.2s ease;
+}
+.btn-social:hover {
+    opacity: 0.85;
+}
+.btn-whatsapp { background-color: #25d366; }
+.btn-instagram { background-color: #e1306c; }
+.btn-linkedin { background-color: #0077b5; }
